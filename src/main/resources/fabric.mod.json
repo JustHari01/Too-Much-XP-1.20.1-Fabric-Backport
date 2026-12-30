@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "mr_tme",
+  "version": "0.2+1.20.1-unofficial.1",
+  "name": "Too Much XP (UNOFFICIAL)",
+  "description": "Removes XP orbs and forces player levels to 999.",
+  "authors": [
+    "sniffercraft34"
+  ],
+  "contributors": [
+    "JustHari01"
+  ],
+  "license": "MIT",
+  "icon": "icon.png",
+  "contact": {
+    "sources": "https://github.com/JustHari01/Too-Much-XP-1.20.1-Fabric-Backport",
+    "homepage": "https://modrinth.com/project/tme"
+  },
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}

@@ -1,0 +1,14 @@
+plugins { id 'fabric-loom' version '1.13.6' }
+group = 'dev.justhari.tme'
+version = '0.2+1.20.1-unofficial.1'
+repositories {
+    mavenCentral()
+}
+dependencies {
+    minecraft 'com.mojang:minecraft:1.20.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.16.14'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.92.2+1.20.1'
+}
+tasks.withType(JavaCompile).configureEach { options.release=17 }
+jar { from 'LICENSE' }
